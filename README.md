@@ -67,11 +67,11 @@ I build things end to end — carts that check out, dashboards that make sense o
 | Project | Description | Tech |
 |---|---|---|
 | [Mariame Plants Ecosystem](https://github.com/Realmaryambano) | Full-stack e-commerce storefront with cart, checkout, and automated PDF invoicing | Flask · SQLAlchemy · SQLite |
-| [E-Commerce Analytics & ML Dashboard](https://github.com/Realmaryambano) | Scraped, cleaned, and modeled e-commerce data into an interactive Streamlit dashboard | Python · Selenium · Scikit-learn |
-| [Enterprise Payroll Hub](https://github.com/Realmaryambano) | Production-ready payroll system, from clock-in to compliant payslip | Next.js · TypeScript · Tailwind CSS |
-| [Retail Sales AI Chatbot](https://github.com/Realmaryambano) | Plain-English Q&A over retail sales data using Google Gemini API | Python · NLP · Streamlit |
-| [Employee Complaint Management System](https://github.com/Realmaryambano) | Internal complaint tracker built for Bonanza Satrangi | Flask · Oracle Database |
-| [Gift Voucher Report Generation System](https://github.com/Realmaryambano) | Excel in, Oracle in between, branded PDF vouchers out | Flask · Oracle · JasperReports |
+| [E-Commerce Analytics & ML Dashboard](https://github.com/Realmaryambano/E-Commerce-Product-Analytics-Machine-Learning-Dashboard) | Scraped, cleaned, and modeled e-commerce data into an interactive Streamlit dashboard | Python · Selenium · Scikit-learn |
+| [Enterprise Payroll Hub](https://github.com/Realmaryambano/enterprise-payroll-hub) | Production-ready payroll system, from clock-in to compliant payslip | Next.js · TypeScript · Tailwind CSS |
+| [Retail Sales AI Chatbot](https://github.com/Realmaryambano/Retail-Sales-AI-Chatbot) | Plain-English Q&A over retail sales data using Google Gemini API | Python · NLP · Streamlit |
+| [Employee Complaint Management System](https://github.com/Realmaryambano/Employee-Complaint-Management-System) | Internal complaint tracker built for Bonanza Satrangi | Flask · Oracle Database |
+| [Gift Voucher Report Generation System](https://github.com/Realmaryambano/gift-voucher-report-generation-system) | Excel in, Oracle in between, branded PDF vouchers out | Flask · Oracle · JasperReports |
 
 ---
 
